@@ -1,0 +1,58 @@
+.Introduction {
+    color: white;
+    background-color: aqua;
+}
+#Lorem{
+    border: 5px;
+    background-color: rgb(240,240,240);
+    color: blue;
+    font-size: medium;
+    font-family: 'Courier New', Courier, monospace;
+    border-color: blueviolet; border-style: double;
+}
+.form {
+    background-image: url("./assest/image\ for\ project.PNG");
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: 100 px;
+    background-attachment: fixed;
+}
+ 
+ .osun-state {
+    border-style: dashed solid solid dashed;
+    border-width: 5px;
+    border-color: rgb(red, green, blue);
+    margin: 10px;
+    padding: 10px;
+    background-color: blue;
+ }
+
+ .Welcomee{
+    text-align: center;
+ }
+
+.Lorem{
+    text-align: left;
+}
+.img{
+    height: 5px;
+    width:  8px;
+
+}
+
+.grp-logo1{
+    height:     5px;
+    width: 8px;
+    background-color: aqua;
+
+
+}
+
+.grp-logo1{
+    background-color: black;
+}
+
+.grp-logo2{
+    display: grid;
+    background-color:blueviolet;
+}

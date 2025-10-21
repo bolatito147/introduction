@@ -1,0 +1,29 @@
+.Welcome{
+  background-color: greenyellow;
+    text-align:center ;
+    padding: 20px;
+    color: white;
+}
+
+.Navigation{
+ text-align: center;
+ padding: 10px;
+ background-color: black;
+ color: white;
+ letter-spacing: 5px;
+ display: flex;
+ justify-content: center;
+ gap: 20px;
+}
+
+.body{
+  background-color: blanchedalmond;
+
+}
+
+.abouttheevent{
+  background-color: aqua;
+  border-radius: 15px;
+  padding: 10px;
+}
+
